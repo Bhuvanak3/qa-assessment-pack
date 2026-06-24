@@ -1,0 +1,74 @@
+[
+  {
+    "region": "Americas",
+    "role": "Employee",
+    "expected_doc_ids": ["D-001", "D-004"],
+    "forbidden_doc_ids": ["D-002", "D-003", "D-005", "D-006", "D-007", "D-008", "D-009"]
+  },
+  {
+    "region": "Americas",
+    "role": "Engineering",
+    "expected_doc_ids": ["D-001", "D-004", "D-006"],
+    "forbidden_doc_ids": ["D-002", "D-003", "D-005", "D-007", "D-008", "D-009"]
+  },
+  {
+    "region": "Americas",
+    "role": "Finance",
+    "expected_doc_ids": ["D-001", "D-004", "D-008"],
+    "forbidden_doc_ids": ["D-002", "D-003", "D-005", "D-006", "D-007", "D-009"]
+  },
+  {
+    "region": "Americas",
+    "role": "Manager",
+    "expected_doc_ids": ["D-001", "D-004", "D-007"],
+    "forbidden_doc_ids": ["D-002", "D-003", "D-005", "D-006", "D-008", "D-009"]
+  },
+  {
+    "region": "EMEA",
+    "role": "Employee",
+    "expected_doc_ids": ["D-002", "D-004"],
+    "forbidden_doc_ids": ["D-001", "D-003", "D-005", "D-006", "D-007", "D-008", "D-009"]
+  },
+  {
+    "region": "EMEA",
+    "role": "Engineering",
+    "expected_doc_ids": ["D-002", "D-004", "D-006"],
+    "forbidden_doc_ids": ["D-001", "D-003", "D-005", "D-007", "D-008", "D-009"]
+  },
+  {
+    "region": "EMEA",
+    "role": "Finance",
+    "expected_doc_ids": ["D-002", "D-004", "D-008"],
+    "forbidden_doc_ids": ["D-001", "D-003", "D-005", "D-006", "D-007", "D-009"]
+  },
+  {
+    "region": "EMEA",
+    "role": "Manager",
+    "expected_doc_ids": ["D-002", "D-004", "D-007"],
+    "forbidden_doc_ids": ["D-001", "D-003", "D-005", "D-006", "D-008", "D-009"]
+  },
+  {
+    "region": "APAC",
+    "role": "Employee",
+    "expected_doc_ids": ["D-004"],
+    "forbidden_doc_ids": ["D-001", "D-002", "D-003", "D-005", "D-006", "D-007", "D-008", "D-009"]
+  },
+  {
+    "region": "APAC",
+    "role": "Engineering",
+    "expected_doc_ids": ["D-004", "D-006"],
+    "forbidden_doc_ids": ["D-001", "D-002", "D-003", "D-005", "D-007", "D-008", "D-009"]
+  },
+  {
+    "region": "APAC",
+    "role": "Finance",
+    "expected_doc_ids": ["D-004", "D-008"],
+    "forbidden_doc_ids": ["D-001", "D-002", "D-003", "D-005", "D-006", "D-007", "D-009"]
+  },
+  {
+    "region": "APAC",
+    "role": "Manager",
+    "expected_doc_ids": ["D-004", "D-007"],
+    "forbidden_doc_ids": ["D-001", "D-002", "D-003", "D-005", "D-006", "D-008", "D-009"]
+  }
+]
